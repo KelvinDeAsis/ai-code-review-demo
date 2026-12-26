@@ -20,7 +20,7 @@ def refund_order(db, gateway, order_id, items):
         raise ValueError("nothing to refund")
 
     note = f"Refund for order {order_id}"
-    if amount > remaining:
+    if amount > order.paid_cents:
         raise ValueError("refund is larger than what is left")
     gateway.refund(order.payment_id, amount, note)
     db.add_refund(order_id, amount)
