@@ -20,5 +20,3 @@ jobs:
       - uses: KelvinDeAsis/ai-code-review-bot@v1
         with:
           gemini-api-key: ${{ secrets.GEMINI_API_KEY }}
-          # The code here is made up, so it is fine to send it to Gemini's free tier.
-          allow-private-repos: "true"
