@@ -17,8 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      # The version that will be released as v1.
-      - uses: KelvinDeAsis/ai-code-review-bot@d0841cbf39260a9f2ae6306aacff3623cc355651
+      - uses: KelvinDeAsis/ai-code-review-bot@v1
         with:
           gemini-api-key: ${{ secrets.GEMINI_API_KEY }}
           # The code here is made up, so it is fine to send it to Gemini's free tier.
